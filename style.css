@@ -1,0 +1,55 @@
+/*
+Theme Name: Twenty Twenty-Four Child
+Theme URI: https://example.com/twentytwentyfour-child
+Description: Child theme for twenty Twenty Four.
+Author: Harsh Kumar
+Author URI: https://example.com
+Template: twentytwentyfour
+Version: 1.0.0
+*/
+
+/*custom CSS */
+
+/*
+Theme Name: Twenty Twenty-Four Child
+Theme URI: https://example.com/twentytwentyfour-child
+Description: Twenty Twenty-Four Theme ka ek custom Child Theme.
+Author: Your Name
+Author URI: https://example.com
+Template: twentytwentyfour
+Version: 1.0.0
+*/
+
+/* --- Task 1: Custom CSS Starts Here --- */
+
+/* 1. Set a different background color for the footer */
+/* Block themes mein footer block ka class name check karna padega, generally ".wp-block-group" ya specific class hoti hai. */
+/* Twenty Twenty-Four mein footer ka default selector often yeh hota hai: */
+
+
+.wp-block-template-part.site-footer {
+    
+    background-color: #e6f7ff !important; 
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* 2. Adjust font sizes for mobile devices */
+@media (max-width: 768px) {
+    /* For main paragraph text */
+    body p {
+        font-size: 16px; /* Thoda chhota kar diya */
+    }
+
+    /* For primary headings */
+    body h1 {
+        font-size: 2.5rem;
+    }
+    
+    /* For secondary headings */
+    body h2 {
+        font-size: 1.8rem;
+    }
+}
+/* --- Task 1: Custom CSS Ends Here --- */
+

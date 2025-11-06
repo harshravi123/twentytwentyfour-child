@@ -1,0 +1,15 @@
+<div id="project-filter-form">
+    <label for="project-type-filter">Filter by Type:</label>
+    <select id="project-type-filter">
+        <option value="">All Types</option>
+        <?php 
+            $terms = get_terms( array( 'taxonomy' => 'project_type', 'hide_empty' => true ) );
+            foreach ( $terms as $term ) {
+                echo '<option value="' . esc_attr( $term->slug ) . '">' . esc_html( $term->name ) . '</option>';
+            }
+        ?>
+    </select>
+</div>
+
+<div id="projects-container">
+    </div>

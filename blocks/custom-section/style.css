@@ -1,0 +1,11 @@
+.custom-section {
+  padding: 40px 20px;
+  background: #fafafa;
+  border: 2px solid #eee;
+  border-radius: 16px;
+}
+
+.custom-section-inner {
+  max-width: 1000px;
+  margin: auto;
+}
